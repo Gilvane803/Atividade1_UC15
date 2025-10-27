@@ -9,5 +9,5 @@ package com.mycompany.atividade1_uc15;
  * @author paulo
  */
 public class Turmas {
-    
+    int x;
 }
